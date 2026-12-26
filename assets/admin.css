@@ -1,0 +1,9 @@
+#woocommerce-product-data ul.wc-tabs li.widthwise_options a::before { content: "\f535"; font-family: dashicons; }
+#widthwise_product_data textarea.widthwise-source { width: 100%; height: auto; font-family: monospace; white-space: pre; tab-size: 8; }
+#widthwise_product_data ._widthwise_source_field .description { display: block; clear: both; margin: 6px 0 0; }
+.widthwise-preview { padding: 12px; }
+.widthwise-scroll { overflow-x: auto; margin-top: 8px; }
+.widthwise-preview table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.widthwise-preview th, .widthwise-preview td { border: 1px solid #dcdcde; padding: 5px 9px; text-align: right; }
+.widthwise-preview th { background: #f6f7f7; }
+.widthwise-about { border-top: 1px solid #eee; }

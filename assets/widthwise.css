@@ -1,0 +1,9 @@
+.widthwise { width: 100%; margin-bottom: 1.25em; }
+.widthwise-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(9em, 1fr)); gap: 1em; max-width: 28em; }
+.widthwise-field { margin: 0; }
+.widthwise-field label { display: block; margin-bottom: .3em; font-weight: 600; }
+.widthwise-field input { width: 100%; box-sizing: border-box; padding: .6em; }
+.widthwise-field input[aria-invalid="true"] { outline: 2px solid #b32d2e; }
+.widthwise-field small { display: block; margin-top: .3em; opacity: .75; }
+.widthwise-result { min-height: 2.4em; margin: 1em 0 0; display: flex; align-items: center; }
+.widthwise-result--price { font-size: 1.6em; font-weight: 700; min-height: 1.5em; font-variant-numeric: tabular-nums; }
